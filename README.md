@@ -1,4 +1,4 @@
-[![Run App <last name>, <first name>](https://github.com/JackB8675309/GithubActions/actions/workflows/ci.yml/badge.svg)](https://github.com/JackB8675309/GithubActions/actions/workflows/ci.yml)
+[![Run App Bettey, Jack](https://github.com/JackB8675309/GithubActions/actions/workflows/ci.yml/badge.svg)](https://github.com/JackB8675309/GithubActions/actions/workflows/ci.yml)
 
 # Do not submit a pull request to `kgerot/GithubActions` or `dteske/TraviCI`. Not following this instruction can ruin the lab for others, so pay attention.
 
